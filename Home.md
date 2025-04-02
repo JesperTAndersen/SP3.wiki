@@ -16,6 +16,8 @@ Rainy day:
 User types incorrect, catches error ask recursively.
 
 **UC2: Main Menu**
+***
+
 System loads User data: Watchlist & Watchedlists, and Selection of Media: Movies/Series
 
 Show User options: 
